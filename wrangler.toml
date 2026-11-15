@@ -1,0 +1,10 @@
+name = "zdravy-nakup"
+main = "src/worker.js"
+compatibility_date = "2026-11-15"
+
+# Statická hra (public/index.html) + API v jednom Workeri.
+# Defaultné smerovanie: asset sa servíruje priamo bez spustenia Workera,
+# /api/verdict (žiadny súbor) prejde do fetch handlera.
+[assets]
+directory = "./public"
+binding = "ASSETS"
