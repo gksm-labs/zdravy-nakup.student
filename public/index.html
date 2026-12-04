@@ -667,7 +667,7 @@
 
       var btn = nextButton("Ísť nakupovať", "", function(){
         try {
-          var u = inp2.value.trim();
+          var u = window.location.origin + DEFAULT_BACKEND_URI;
           if (u) localStorage.setItem(LS_KEY, u); else localStorage.removeItem(LS_KEY);
         } catch (e) { /* localStorage nedostupné — hra beží ďalej bez AI */ }
         screenShop();
