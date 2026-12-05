@@ -1,6 +1,7 @@
 name = "zdravy-nakup"
 main = "src/worker.js"
 compatibility_date = "2026-11-15"
+account_id = "e8952984c2cf20b11a18af42cd36a1b9"
 
 # Statická hra (public/index.html) + API v jednom Workeri.
 # Defaultné smerovanie: asset sa servíruje priamo bez spustenia Workera,
