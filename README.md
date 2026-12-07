@@ -1,16 +1,11 @@
 # Zdravý nákup
 
 Hra k projektu **Cholesterol pod kontrolou** (septima, Gymnázium Karola Štúra, Modra)
-— Jakub Majda a Jozef Steinhübl.
 
 Tímy nakupujú 8 predmetov z obchodu so 98 položkami (potraviny, nápoje,
 životný štýl, Tatratea) a svoj nákup obhajujú pred „výživovým súdom".
 Body predmetov sú skryté, odhalia sa až pri pokladni.
 Skóre: 50 + súčet bodov × 0,625, najlepší možný nákup je 94/100.
-
-Všetko beží v **jednom Cloudflare Workeri**: statická hra aj AI backend
-(Workers Static Assets — Pages sú od apríla 2025 zmrazené, toto je
-odporúčaná cesta).
 
 ## Štruktúra
 
