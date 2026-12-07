@@ -33,16 +33,3 @@ npx wrangler login
 npx wrangler secret put GEMINI_API_KEY   # kľúč z Google AI Studio
 npx wrangler deploy
 ```
-
-Po deployi hra beží na `https://zdravy-nakup.<tvoj-subdomain>.workers.dev`
-a API na tej istej doméne na `/api/verdict`.
-
-Lokálny vývoj: `npx wrangler dev` (hra aj API naraz).
-
-## Prebudovanie PDF
-
-Typst 0.15.1:
-
-```sh
-typst compile docs/zdravy-nakup-prehlad-predmetov.typ
-```
