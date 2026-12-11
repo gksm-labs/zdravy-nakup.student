@@ -1,0 +1,14 @@
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{height:100%;}
+body{
+  font-family:"Nunito",system-ui,sans-serif;color:var(--ink);
+  background:
+    linear-gradient(rgba(120,100,60,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120,100,60,.05) 1px, transparent 1px),
+    var(--cream);
+  background-size:26px 26px,26px 26px,auto;
+  line-height:1.5;-webkit-text-size-adjust:100%;
+}
+h1,h2,h3,.display{font-family:"Baloo 2","Nunito",sans-serif;line-height:1.12;}
+button{font-family:inherit;cursor:pointer;min-height:48px;}
+input,textarea{font-family:inherit;}
